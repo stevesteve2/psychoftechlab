@@ -655,3 +655,4 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 .page-hero p{font-size:15.5px;line-height:1.65;max-width:680px}
 .more-btn{margin-top:28px;text-align:center}
 .about-links{line-height:2.05}.about-links span{margin:0 8px}
+.about-links a{white-space:nowrap}@media(max-width:520px){.about-links a{white-space:normal}}
