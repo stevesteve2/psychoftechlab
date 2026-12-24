@@ -246,6 +246,13 @@ PEOPLE_BODY = """
         <div class="bio-links"><a href="https://sc.cs.cmu.edu/people/students/changyang-wu.html" target="_blank" rel="noopener">CMU page</a><a href="mailto:changyaw@andrew.cmu.edu">Email</a></div>
       </div>
     </div>
+    <div class="affiliates">
+      <h2>Research Assistants and Lab Affiliates</h2>
+      <ul class="aff-list">
+        <li>Johnny Yao</li>
+        <li>Meghna Adduri</li>
+      </ul>
+    </div>
   </div>
 </section>
 """
