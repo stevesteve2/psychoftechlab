@@ -8,8 +8,7 @@ INDEX_BODY = """
       <div class="eyebrow pop p1">Carnegie Mellon University · Human-Computer Interaction Institute</div>
       <h1 class="lab-title pop p2">The Psychology of Technology&nbsp;Lab.</h1>
       <p class="lede pop p3">We study how emerging technologies, such as <strong>social media</strong> and
-        <strong>AI</strong>, impact us. We build on theory from psychology, and use a variety of
-        methods, including computational text analysis, field experiments, and global studies.</p>
+        <strong>AI</strong>, impact us, building on theory and methods from psychology.</p>
       <p class="director pop p4">Principal Investigator: <strong>Steve Rathje</strong>, Assistant Professor,
         Human-Computer Interaction Institute, School of Computer Science, Carnegie Mellon University</p>
       <div class="cta-row pop p5">
@@ -49,7 +48,7 @@ INDEX_BODY = """
 <section id="methods">
   <div class="wrap">
     <div class="section-head">
-      <h2>Our work uses the following methods:</h2>
+      <h2>Our work uses a variety of methods, including:</h2>
     </div>
     <div class="methods">
       <div class="method">

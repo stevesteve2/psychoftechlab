@@ -377,6 +377,36 @@ INSIDE_BODY = """
 </section>
 """
 
+GRANTS_BODY = """
+<div class="wrap page-hero">
+  <h1>Current grants and projects</h1>
+</div>
+<section style="padding-top:28px">
+  <div class="wrap">
+    <div class="cards grants">
+      <div class="card">
+        <div class="kp-venue">National Science Foundation · 2026–2029</div>
+        <h3>Understanding the Impact of Overly Agreeable AI Chatbots</h3>
+        <p>This project examines why people are drawn to overly agreeable chatbots, measures the
+           long-term consequences of repeated interaction with these chatbots on attitudes and
+           decisions, and explores how to design neutral AI chatbots that improve decision-making
+           but are still enjoyable to use.</p>
+        <p class="grant-people">PI: Steve Rathje. Co-Is: Robert Kraut and Jay J. Van Bavel.</p>
+        <div class="links"><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2616250" target="_blank" rel="noopener">View the NSF award →</a></div>
+      </div>
+      <div class="card">
+        <div class="kp-venue">Huo Family Foundation Junior Faculty Grant · 2026</div>
+        <h3>A longitudinal RCT testing the causal impact of AI chatbot affordances on mental health</h3>
+        <p>Longitudinal field experiments to test the causal impact of specific chatbot behaviors
+           on mental health and social behavior.</p>
+        <p class="grant-people">PI: Steve Rathje.</p>
+        <div class="links"><a href="https://huofamilyfoundation.org/our-grants/junior-faculty-research-grants/" target="_blank" rel="noopener">Huo Family Foundation Junior Faculty Research Grants →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+"""
+
 page("index.html", "Psychology of Technology Lab — Carnegie Mellon University",
      "The Psychology of Technology Lab at Carnegie Mellon University, led by Steve Rathje, studies how social media and AI shape belief, emotion, and division.",
      INDEX_BODY.replace("__KP_GRID__", KP_GRID), INDEX_SCRIPT + KP_TAP_JS)
@@ -412,4 +442,7 @@ page("join.html", "Work With Us — Psychology of Technology Lab",
 page("inside.html", "Inside the Lab — Psychology of Technology Lab",
      "Photos from inside the Psychology of Technology Lab at Carnegie Mellon University.",
      INSIDE_BODY)
+page("grants.html", "Current Grants and Projects — Psychology of Technology Lab",
+     "Current grants and projects at the Psychology of Technology Lab at Carnegie Mellon University.",
+     GRANTS_BODY)
 print("done")
