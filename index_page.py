@@ -107,7 +107,19 @@ INDEX_BODY = """
     <div class="kp-grid">
 __KP_GRID__
     </div>
-    <p class="see-all"><a href="publications.html">Check out all our publications →</a></p>
+  </div>
+</section>
+
+<section id="more" class="more-home">
+  <div class="wrap">
+    <div class="more-links">
+      <a href="publications.html"><span>Check out more of our publications</span><i aria-hidden="true">→</i></a>
+      <a href="grants.html"><span>See our current grants and projects</span><i aria-hidden="true">→</i></a>
+      <a href="people.html"><span>Meet the people in the lab</span><i aria-hidden="true">→</i></a>
+      <a href="inside.html"><span>See inside the lab</span><i aria-hidden="true">→</i></a>
+      <a href="media.html"><span>See our media coverage</span><i aria-hidden="true">→</i></a>
+      <a href="join.html"><span>Work with us</span><i aria-hidden="true">→</i></a>
+    </div>
   </div>
 </section>
 """
