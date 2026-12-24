@@ -215,6 +215,7 @@ PEOPLE_BODY = """
       <div>
         <h3>Meryl Ye</h3>
         <div class="role">PhD Student (2024–)</div>
+        <div class="bio-links"><a href="https://merylye.github.io/" target="_blank" rel="noopener">Website</a><a href="mailto:merylye@cmu.edu">Email</a></div>
       </div>
     </div>
     <div class="bio">
@@ -222,6 +223,7 @@ PEOPLE_BODY = """
       <div>
         <h3>Kevin Hernandez</h3>
         <div class="role">PhD Student (2026–)</div>
+        <div class="bio-links"><a href="https://kevvinnnh.github.io/" target="_blank" rel="noopener">Website</a><a href="mailto:kevinher@andrew.cmu.edu">Email</a></div>
       </div>
     </div>
     <div class="bio">
@@ -229,6 +231,7 @@ PEOPLE_BODY = """
       <div>
         <h3>Changyang Wu</h3>
         <div class="role">PhD Student (2026–)</div>
+        <div class="bio-links"><a href="https://sc.cs.cmu.edu/people/students/changyang-wu.html" target="_blank" rel="noopener">CMU page</a><a href="mailto:changyaw@andrew.cmu.edu">Email</a></div>
       </div>
     </div>
   </div>
