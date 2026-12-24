@@ -530,3 +530,5 @@ section+footer,footer{margin-top:auto}
 .ss-dots button{width:8px;height:8px;border-radius:99px;border:none;padding:0;cursor:pointer;background:rgba(255,255,255,.5);transition:width .3s,background .3s}
 .ss-dots button.on{width:22px;background:#fff}
 @media(prefers-reduced-motion:reduce){.slide,.slide img{transition:none}.slide img{transform:none}}
+.inside-home{padding:8px 0 24px;scroll-margin-top:84px}
+.inside-grid .see-all+.see-all{margin-top:8px}

@@ -12,8 +12,8 @@ INDEX_BODY = """
       <p class="director pop p4">Principal Investigator: <strong>Steve Rathje</strong>, Assistant Professor,
         Human-Computer Interaction Institute, School of Computer Science, Carnegie Mellon University</p>
       <div class="cta-row pop p5">
-        <a class="btn primary" href="publications.html">Publications</a>
-        <a class="btn ghost" href="#methods">How we work</a>
+        <a class="btn primary" href="#inside">Learn about us</a>
+        <a class="btn ghost" href="publications.html">Read our work</a>
       </div>
     </div>
     <div class="brain-wrap pop p3" aria-hidden="true">
@@ -23,6 +23,27 @@ INDEX_BODY = """
 </header>
 
 
+
+<section id="inside" class="inside-home">
+  <div class="wrap inside-grid">
+    <div class="section-head">
+      <h2>Inside the lab</h2>
+      <p class="see-all"><a href="https://www.cmu.edu/news/stories/archives/2026/december/the-surprising-ways-social-media-and-ai-impact-users-on-and-offline" target="_blank" rel="noopener">Read a profile of our work →</a></p>
+      <p class="see-all"><a href="inside.html">More photos →</a></p>
+    </div>
+    <div class="slideshow" aria-roledescription="carousel" aria-label="Photos from inside the lab">
+      <figure class="slide on"><img src="images/lab-meeting.jpg" alt="A lab meeting"><figcaption>Weekly lab meeting</figcaption></figure>
+      <figure class="slide"><img src="images/lab-1on1.jpg" alt="Steve Rathje talking with a PhD student across a desk" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
+      <figure class="slide"><img src="images/lab-theater.jpg" alt="Lab members holding up programs at a musical" loading="lazy" style="object-position:50% 40%"><figcaption>Lab theater trip</figcaption></figure>
+      <figure class="slide"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"></figure>
+      <figure class="slide"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"></figure>
+      <figure class="slide"><img src="images/lab-room.jpg" alt="Lab members around a table during a presentation" loading="lazy"></figure>
+      <button class="ss-nav ss-prev" type="button" aria-label="Previous photo">‹</button>
+      <button class="ss-nav ss-next" type="button" aria-label="Next photo">›</button>
+      <div class="ss-dots"></div>
+    </div>
+  </div>
+</section>
 
 <section id="methods">
   <div class="wrap">
@@ -65,26 +86,6 @@ INDEX_BODY = """
 </section>
 
 
-
-<section id="inside" class="inside-home">
-  <div class="wrap inside-grid">
-    <div class="section-head">
-      <h2>Inside the lab</h2>
-      <p class="see-all"><a href="inside.html">More photos →</a></p>
-    </div>
-    <div class="slideshow" aria-roledescription="carousel" aria-label="Photos from inside the lab">
-      <figure class="slide on"><img src="images/lab-meeting.jpg" alt="A lab meeting"><figcaption>Weekly lab meeting</figcaption></figure>
-      <figure class="slide"><img src="images/lab-1on1.jpg" alt="Steve Rathje talking with a PhD student across a desk" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
-      <figure class="slide"><img src="images/lab-theater.jpg" alt="Lab members holding up programs at a musical" loading="lazy" style="object-position:50% 40%"><figcaption>Lab theater trip</figcaption></figure>
-      <figure class="slide"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"></figure>
-      <figure class="slide"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"></figure>
-      <figure class="slide"><img src="images/lab-room.jpg" alt="Lab members around a table during a presentation" loading="lazy"></figure>
-      <button class="ss-nav ss-prev" type="button" aria-label="Previous photo">‹</button>
-      <button class="ss-nav ss-next" type="button" aria-label="Next photo">›</button>
-      <div class="ss-dots"></div>
-    </div>
-  </div>
-</section>
 
 <section id="key-pubs">
   <div class="wrap">
