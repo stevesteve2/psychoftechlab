@@ -274,6 +274,11 @@ MEDIA_BODY = """
         <div class="feature-more">Read the profile →</div>
       </div>
     </a>
+    <div class="section-head"><h2 style="font-size:26px">Press coverage</h2></div>
+    <p class="press-logos" style="margin-bottom:56px">Our research has been covered by the <strong><a href="https://www.nytimes.com/2022/10/06/opinion/elon-musk-twitter.html" target="_blank" rel="noopener">New York Times</a></strong> ·
+      <strong><a href="https://www.washingtonpost.com/politics/2021/07/13/why-facebook-really-really-doesnt-want-discourage-extremism/" target="_blank" rel="noopener">Washington Post</a></strong> · <strong><a href="https://www.bbc.com/news/technology-57558028" target="_blank" rel="noopener">BBC</a></strong> · <strong><a href="https://www.nbcnews.com/tech/tech-news/go-viral-social-media-attack-political-opponent-study-says-rcna1277" target="_blank" rel="noopener">NBC</a></strong> ·
+      <strong><a href="https://www.wsj.com/articles/reason-why-you-should-attend-live-theater-11636403394" target="_blank" rel="noopener">Wall Street Journal</a></strong> · <strong><a href="https://www.theatlantic.com/magazine/archive/2022/05/social-media-democracy-trust-babel/629369/" target="_blank" rel="noopener">The Atlantic</a></strong> ·
+      <strong><a href="https://www.theguardian.com/education/2021/jun/30/critical-race-theory-rightwing-social-media-viral-video" target="_blank" rel="noopener">The Guardian</a></strong> · <strong><a href="https://www.youtube.com/watch?v=WLfr7sU5W2E" target="_blank" rel="noopener">60 Minutes</a></strong> and more.</p>
     <div class="section-head"><h2 style="font-size:26px">Selected Media Appearances</h2></div>
     <div class="video-grid">
       <figure class="vid">
@@ -348,12 +353,6 @@ MEDIA_BODY = """
       <li><b><a href="https://www.theguardian.com/science/head-quarters/2017/jul/20/the-power-of-framing-its-not-what-you-say-its-how-you-say-it" target="_blank" rel="noopener">The power of framing: it’s not what you say, it’s how you say it</a></b> <span>— The Guardian</span></li>
       <li><b><a href="https://www.psychologytoday.com/us/blog/words-matter/201810/why-people-ignore-facts" target="_blank" rel="noopener">Why People Ignore Facts</a></b> <span>— Psychology Today</span></li>
     </ul>
-
-    <div class="section-head"><h2 style="font-size:26px">Press coverage</h2></div>
-    <p class="press-logos">Our research has been covered by the <strong><a href="https://www.nytimes.com/2022/10/06/opinion/elon-musk-twitter.html" target="_blank" rel="noopener">New York Times</a></strong> ·
-      <strong><a href="https://www.washingtonpost.com/politics/2021/07/13/why-facebook-really-really-doesnt-want-discourage-extremism/" target="_blank" rel="noopener">Washington Post</a></strong> · <strong><a href="https://www.bbc.com/news/technology-57558028" target="_blank" rel="noopener">BBC</a></strong> · <strong><a href="https://www.nbcnews.com/tech/tech-news/go-viral-social-media-attack-political-opponent-study-says-rcna1277" target="_blank" rel="noopener">NBC</a></strong> ·
-      <strong><a href="https://www.wsj.com/articles/reason-why-you-should-attend-live-theater-11636403394" target="_blank" rel="noopener">Wall Street Journal</a></strong> · <strong><a href="https://www.theatlantic.com/magazine/archive/2022/05/social-media-democracy-trust-babel/629369/" target="_blank" rel="noopener">The Atlantic</a></strong> ·
-      <strong><a href="https://www.theguardian.com/education/2021/jun/30/critical-race-theory-rightwing-social-media-viral-video" target="_blank" rel="noopener">The Guardian</a></strong> · <strong><a href="https://www.youtube.com/watch?v=WLfr7sU5W2E" target="_blank" rel="noopener">60 Minutes</a></strong> and more.</p>
   </div>
 </section>
 """
