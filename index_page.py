@@ -27,7 +27,16 @@ INDEX_BODY = """
 <section id="inside" class="inside-home">
   <div class="wrap inside-grid">
     <div class="section-head">
-      <h2>Inside the lab</h2>
+      <h2>About</h2>
+      <div class="lab-goals">
+        <p>The goal of the Psychology of Technology Lab is to:</p>
+        <ol type="a">
+          <li>conduct rigorous research to help understand how emerging technologies impact important
+              psychological variables, such as polarization and well-being</li>
+          <li>train the next generation of scientists</li>
+          <li>communicate our scientific results to impact the real world</li>
+        </ol>
+      </div>
       <p class="see-all"><a href="https://www.cmu.edu/news/stories/archives/2026/december/the-surprising-ways-social-media-and-ai-impact-users-on-and-offline" target="_blank" rel="noopener">Read a profile of our work →</a></p>
       <p class="see-all"><a href="inside.html">See more of the lab →</a></p>
     </div>

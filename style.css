@@ -594,3 +594,11 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 .lab-goals li{counter-increment:g;position:relative;padding-left:40px;color:var(--muted)}
 .lab-goals li::before{content:counter(g,lower-alpha);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;
   background:var(--accent-soft);color:var(--accent);font-size:13.5px;font-weight:700;display:flex;align-items:center;justify-content:center}
+
+/* homepage About block beside the slideshow */
+.inside-grid{grid-template-columns:.85fr 1fr;gap:52px}
+@media(max-width:860px){.inside-grid{grid-template-columns:1fr;gap:24px}}
+.inside-grid .section-head{max-width:none}
+.inside-grid .section-head h2{margin-bottom:16px}
+.inside-grid .lab-goals{font-size:16.5px;margin-bottom:20px;max-width:none}
+.inside-grid .section-head .lab-goals p{color:var(--ink)}
