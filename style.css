@@ -731,3 +731,4 @@ body.onepage>section:last-of-type{flex:none}
 h2.sub{margin-bottom:18px}
 #join .cards{grid-template-columns:repeat(3,1fr)}
 @media(max-width:900px){#join .cards{grid-template-columns:1fr}}
+.page-hero p{max-width:none}
