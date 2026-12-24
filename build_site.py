@@ -13,6 +13,16 @@ FOOT = (ROOT / "_foot.tmpl").read_text()
 
 SITE = "https://stevesteve2.github.io/psychoftechlab/"   # change this when the custom domain is connected
 
+# reading order: each page ends with a band leading to the next one
+ORDER = [("index.html", "Home"), ("publications.html", "Publications"), ("grants.html", "Grants & Projects"), ("people.html", "People"),
+         ("inside.html", "Inside the Lab"), ("media.html", "Media"), ("join.html", "Work With Us")]
+def next_band(fname):
+    names = [f for f, _ in ORDER]
+    if fname not in names or fname == names[-1]: return ""
+    nf, nt = ORDER[names.index(fname) + 1]
+    return f'''<a class="next-page" href="{nf}"><div class="wrap"><span>Next</span><b>{nt.replace("&", "&amp;")}</b><i aria-hidden="true">↓</i></div></a>
+'''
+
 def page(fname, title, desc, body, extra_script=""):
     nav = NAV if fname == "index.html" else NAV.replace(f'href="{fname}"', f'href="{fname}" class="active keep"')
     html = f"""<!DOCTYPE html>
@@ -36,7 +46,7 @@ def page(fname, title, desc, body, extra_script=""):
 <body>
 {nav}
 {body}
-{FOOT}{extra_script}
+{next_band(fname)}{FOOT}{extra_script}
 </body>
 </html>"""
     (ROOT / fname).write_text(html)

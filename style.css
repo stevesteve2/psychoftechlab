@@ -656,3 +656,21 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 .more-btn{margin-top:28px;text-align:center}
 .about-links{line-height:2.05}.about-links span{margin:0 8px}
 .about-links a{white-space:nowrap}@media(max-width:520px){.about-links a{white-space:normal}}
+
+/* moving between pages: soft cross-fade, and a band at the end of each page leading to the next */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:vt-out .28s ease both}
+::view-transition-new(root){animation:vt-in .42s cubic-bezier(.2,.7,.3,1) both}
+@keyframes vt-out{to{opacity:0;transform:translateY(-18px)}}
+@keyframes vt-in{from{opacity:0;transform:translateY(28px)}}
+@media(prefers-reduced-motion:reduce){::view-transition-old(root),::view-transition-new(root){animation:none}}
+.next-page{display:block;text-decoration:none;border-top:1px solid var(--hairline);padding:44px 0 48px;text-align:center;
+  background:linear-gradient(180deg,transparent,var(--accent-soft));transition:background .25s}
+.next-page span{display:block;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.next-page b{display:block;font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:clamp(26px,3.4vw,38px);letter-spacing:-.02em;color:var(--ink);transition:color .2s}
+.next-page i{display:inline-block;font-style:normal;color:var(--accent);font-size:20px;margin-top:8px;transition:transform .25s}
+.next-page:hover b{color:var(--accent)}
+.next-page:hover i{transform:translateY(5px)}
+.next-page+footer{margin-top:0}
+footer{margin-top:0}
+body>section:last-of-type{flex:1}
