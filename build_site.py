@@ -200,8 +200,7 @@ PEOPLE_BODY = """
            communication, and his writing has appeared in the Washington Post, the Guardian, the
            New York Times, the Los Angeles Times, the Boston Globe, and Psychology Today. He also
            makes science communication videos on TikTok under the name
-           <a href="https://www.tiktok.com/@stevepsychology" target="_blank" rel="noopener">@stevepsychology</a>
-           and has more than 1 million followers.</p>
+           <a href="https://www.tiktok.com/@stevepsychology" target="_blank" rel="noopener">@stevepsychology</a>.</p>
         <p style="margin-top:12px"><a href="https://stevenrathje.com/media/Steve%20Rathje%20CV%202026.pdf" target="_blank" rel="noopener">Curriculum Vitae →</a></p>
         <div class="bio-links">
           <a href="https://stevenrathje.com" target="_blank" rel="noopener">Website</a>
@@ -301,7 +300,7 @@ MEDIA_BODY = """
         <iframe src="https://www.tiktok.com/embed/v2/7568992502691138839" title="TikTok by @stevepsychology" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </figure>
     </div>
-    <p class="see-all" style="margin-bottom:56px"><a href="https://www.tiktok.com/@stevepsychology" target="_blank" rel="noopener">More on @stevepsychology (1M+ followers) →</a></p>
+    <p class="see-all" style="margin-bottom:56px"><a href="https://www.tiktok.com/@stevepsychology" target="_blank" rel="noopener">More on @stevepsychology →</a></p>
     <div class="section-head"><h2 style="font-size:26px">Podcasts</h2></div>
     <a class="podcast-banner" href="https://freakonomics.com/podcast/why-is-u-s-media-so-negative/" target="_blank" rel="noopener">
       <span class="podcast-eyebrow">Podcast</span>
