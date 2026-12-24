@@ -66,9 +66,9 @@ INDEX_BODY = """
         <h3>Lab &amp; Field Experiments</h3>
         <div class="links"><span class="links-label">Example publications</span>
           <a href="https://osf.io/preprints/psyarxiv/vmyek_v1" target="_blank" rel="noopener">The impact of sycophantic AI on attitudes and decisions</a>
-          <span class="venue">Under review</span>
+          <span class="venue">Invited revision, Nature Human Behaviour</span>
           <a href="https://doi.org/10.31234/osf.io/acbwg" target="_blank" rel="noopener">Unfollowing partisan accounts reduces out-party animosity and increases social media satisfaction</a>
-          <span class="venue">Under review</span>
+          <span class="venue">Invited revision, Nature Communications</span>
           <a href="https://doi.org/10.1038/s41562-023-01540-w" target="_blank" rel="noopener">Accuracy and social motivations shape belief in (mis)information</a>
           <span class="venue">Nature Human Behaviour</span>
         </div>
@@ -77,7 +77,7 @@ INDEX_BODY = """
         <div class="micon-frame"><canvas id="mGlobe" width="220" height="150"></canvas></div>
         <h3>Global Studies</h3>
         <div class="links"><span class="links-label">Example publications</span>
-          <a href="https://osf.io/preprints/psyarxiv/ujtxa_v1" target="_blank" rel="noopener">Testing the causal impact of social media usage around the globe</a>
+          <a href="https://osf.io/preprints/psyarxiv/ujtxa_v1" target="_blank" rel="noopener">Testing the causal impact of social media reduction around the globe</a>
           <span class="venue">In Principle Acceptance of Registered Report, Nature</span>
         </div>
       </div>

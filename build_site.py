@@ -41,14 +41,19 @@ def pub(venue, title, url, authors):
       <div class="authors">{authors}</div></div></div>'''
 
 SOCIAL = "".join([
- pub("Nature · RR", "Testing the causal impact of social media usage around the globe",
+ pub("Nature · RR", "Testing the causal impact of social media reduction around the globe",
      "https://osf.io/preprints/psyarxiv/ujtxa_v1",
      "Rathje*, Asimovic*, Ventura*, Mughal, Karsting, Robertson, Barrie, The Global Social Media Experiment Team, Tucker &amp; Van Bavel — Registered Report, In-Principle Acceptance at Nature"),
  pub("TiCS · 2025", "The psychology of virality", "https://doi.org/10.1016/j.tics.2025.06.014",
      "Rathje &amp; Van Bavel — Trends in Cognitive Sciences"),
  pub("Preprint", "Unfollowing partisan accounts reduces out-party animosity and increases social media satisfaction",
      "https://doi.org/10.31234/osf.io/acbwg",
-     "Rathje, He, Harjani, Roozenbeek, Pretus, Gray, van der Linden &amp; Van Bavel — preprint under review"),
+     "Rathje, He, Harjani, Roozenbeek, Pretus, Gray, van der Linden &amp; Van Bavel — invited revision at Nature Communications"),
+ pub("Sci Rep · 2026", "Social comparison and maladaptive emotion regulation are associated with poorer mental health in social media users", "",
+     "Castillo-Gualda, Rathje &amp; Ramos-Cejudo — Scientific Reports"),
+ pub("PNAS Nexus · 2025", "Estimating the effect size of moral contagion in online networks: A pre-registered replication and meta-analysis",
+     "https://doi.org/10.1093/pnasnexus/pgaf327",
+     "Brady, Rathje, Globig &amp; Van Bavel — PNAS Nexus"),
  pub("Nature · 2024", "To tackle social-media harms, mandate data access for researchers",
      "https://doi.org/10.1038/d41586-024-02853-0", "Rathje — Nature (Correspondence)"),
  pub("PPS · 2023", "People think that social media platforms do (but should not) amplify divisive content",
@@ -73,13 +78,17 @@ SOCIAL = "".join([
 AI = "".join([
  pub("Preprint", "The Impact of Sycophantic AI on Attitudes and Decisions",
      "https://osf.io/preprints/psyarxiv/vmyek_v1",
-     "Rathje, Ye, Globig, Pillai, Oldemburgo de Mello, Chen &amp; Van Bavel — preprint under review"),
+     "Rathje, Ye, Globig, Pillai, Oldemburgo de Mello, Chen &amp; Van Bavel — invited revision at Nature Human Behaviour"),
  pub("Preprint", "Individual-level interventions against sycophantic AI reduce its appeal but not its persuasiveness",
      "https://arxiv.org/abs/2607.25166",
-     "Ye, Kraut &amp; Rathje — preprint"),
+     "Ye, Kraut &amp; Rathje — under revision at FAccT"),
  pub("Preprint", "What counts as AI sycophancy? A taxonomy and expert survey of a fragmented construct",
      "https://arxiv.org/abs/2605.21778",
-     "Ye, Ibrahim, Bo, Cheng, Mattsson, Vennemeyer, Kraut &amp; Rathje — preprint"),
+     "Ye, Ibrahim, Bo, Cheng, Mattsson, Vennemeyer, Kraut &amp; Rathje — under revision at FAccT"),
+ pub("Nature · 2026", "Artificial intelligence and the future of public opinion research", "",
+     "Hillygus, Rothschild, Clinton, Barari, Buskirk, Kreuter, Marlar, Rathje &amp; Shaw — Nature"),
+ pub("CHB · In press", "Perceived (mis)alignment in generative artificial intelligence varies across cultures", "",
+     "Globig, Xu, Rathje &amp; Van Bavel — Computers in Human Behavior"),
  pub("NHB · 2026", "A reporting checklist for LLMs in behavioural science", "",
      "Feuerriegel, Barrie, Crockett, Globig, McLoughlin, Mirea, Spirling, Yang, … Rathje &amp; Ribeiro — Nature Human Behaviour"),
  pub("Nat Comp Sci · 2025", "Generative language models exhibit social identity biases",
@@ -97,8 +106,17 @@ AI = "".join([
 ])
 
 OTHER = "".join([
+ pub("PNAS · In press", "Liberal paternalism: Weak-victim narratives facilitate the disempowering treatment of refugees and low-income individuals", "",
+     "Bauer, Rathje &amp; Walton — Proceedings of the National Academy of Sciences"),
  pub("Nature · 2026", "Investigating the analytical robustness of the social and behavioural sciences", "",
      "Aczel, Szaszi, Clelland, … Rathje, … Nosek — Nature"),
+ pub("PNAS Nexus · 2026", "A megastudy of behavioral interventions to catalyze public, political, and financial climate advocacy",
+     "https://doi.org/10.1093/pnasnexus/pgaf400",
+     "Goldwert, Constantino, Patel, … Rathje, … Vlasceanu — PNAS Nexus"),
+ pub("SPPC · 2026", "An identity-based approach to polarization and public health", "",
+     "Pillai, Globig, Rathje, Sternisko, Thériault &amp; Van Bavel — Social and Personality Psychology Compass"),
+ pub("JPCS · In press", "Bringing our tribes together: The promise and peril of interdisciplinary research on epistemically suspect beliefs", "",
+     "Van Bavel, Pillai &amp; Rathje — Journal of Psychopathology and Clinical Science"),
  pub("Science · 2024", "Megastudy testing 25 treatments to reduce antidemocratic attitudes and partisan animosity",
      "https://doi.org/10.1126/science.adh4764",
      "Voelkel, Stagnaro, Chu, … Rathje, … Willer — Science"),
@@ -142,7 +160,7 @@ PUBS_BODY = f"""
       {OTHER}
     </div>
     </div>
-    <p class="see-all"><a href="https://scholar.google.com/citations?user=tw5jvawAAAAJ" target="_blank" rel="noopener">All 45+ publications on Google Scholar →</a></p>
+    <p class="see-all"><a href="https://scholar.google.com/citations?user=tw5jvawAAAAJ" target="_blank" rel="noopener">All 47 publications on Google Scholar →</a></p>
   </div>
 </section>
 """
