@@ -12,7 +12,7 @@ INDEX_BODY = """
       <p class="director pop p4">Principal Investigator: <strong>Steve Rathje</strong>, Assistant Professor,
         Human-Computer Interaction Institute, School of Computer Science, Carnegie Mellon University</p>
       <div class="cta-row pop p5">
-        <a class="btn primary" href="join.html">Join the lab</a>
+        <a class="btn primary" href="publications.html">Publications</a>
         <a class="btn ghost" href="#methods">How we work</a>
       </div>
     </div>
@@ -66,6 +66,26 @@ INDEX_BODY = """
 
 
 
+<section id="inside" class="inside-home">
+  <div class="wrap inside-grid">
+    <div class="section-head">
+      <h2>Inside the lab</h2>
+      <p class="see-all"><a href="inside.html">More photos →</a></p>
+    </div>
+    <div class="slideshow" aria-roledescription="carousel" aria-label="Photos from inside the lab">
+      <figure class="slide on"><img src="images/lab-meeting.jpg" alt="A lab meeting"><figcaption>Weekly lab meeting</figcaption></figure>
+      <figure class="slide"><img src="images/lab-1on1.jpg" alt="Steve Rathje talking with a PhD student across a desk" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
+      <figure class="slide"><img src="images/lab-theater.jpg" alt="Lab members holding up programs at a musical" loading="lazy" style="object-position:50% 40%"><figcaption>Lab theater trip</figcaption></figure>
+      <figure class="slide"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"></figure>
+      <figure class="slide"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"></figure>
+      <figure class="slide"><img src="images/lab-room.jpg" alt="Lab members around a table during a presentation" loading="lazy"></figure>
+      <button class="ss-nav ss-prev" type="button" aria-label="Previous photo">‹</button>
+      <button class="ss-nav ss-next" type="button" aria-label="Next photo">›</button>
+      <div class="ss-dots"></div>
+    </div>
+  </div>
+</section>
+
 <section id="key-pubs">
   <div class="wrap">
     <div class="section-head">
@@ -81,6 +101,25 @@ __KP_GRID__
 
 INDEX_SCRIPT = """
 <script>
+// ===== photo slideshow: rotates on its own, pauses on hover/focus =====
+(function(){
+  const ss=document.querySelector('.slideshow'); if(!ss) return;
+  const slides=[...ss.querySelectorAll('.slide')], dots=ss.querySelector('.ss-dots'); let i=0, timer=null;
+  slides.forEach((_,k)=>{const b=document.createElement('button'); b.type='button'; b.setAttribute('aria-label','Photo '+(k+1));
+    b.addEventListener('click',()=>{go(k);restart();}); dots.appendChild(b);});
+  const go=n=>{i=(n+slides.length)%slides.length;
+    slides.forEach((s,k)=>s.classList.toggle('on',k===i)); [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===i));};
+  const stop=()=>{clearInterval(timer);timer=null;};
+  const start=()=>{if(!timer && !matchMedia('(prefers-reduced-motion: reduce)').matches) timer=setInterval(()=>go(i+1),4500);};
+  const restart=()=>{stop();start();};
+  ss.querySelector('.ss-prev').addEventListener('click',()=>{go(i-1);restart();});
+  ss.querySelector('.ss-next').addEventListener('click',()=>{go(i+1);restart();});
+  ss.addEventListener('mouseenter',stop); ss.addEventListener('mouseleave',start);
+  ss.addEventListener('focusin',stop); ss.addEventListener('focusout',start);
+  document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+  go(0); start();
+})();
+
 // ===== stat counters =====
 const fmt=n=>n>=1e6?(n/1e6)+'M':n.toLocaleString();
 const animate=el=>{const target=+el.dataset.count,suffix=el.dataset.suffix||'';

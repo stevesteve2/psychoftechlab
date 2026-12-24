@@ -493,3 +493,40 @@ section+footer,footer{margin-top:auto}
 .photo-credit a{color:var(--accent);text-decoration:none;font-weight:500;margin-left:6px}
 .photo-credit a:hover{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:1000px){.nav-links{gap:2px}.nav-links a{padding:7px 9px;font-size:14px}}
+
+/* nav: Work With Us is an ordinary link again */
+.nav-links a[href="join.html"]{background:none;color:var(--muted);margin-left:0}
+.nav-links a[href="join.html"]:hover,.nav-links a[href="join.html"].active{background:var(--accent-soft);color:var(--accent)}
+
+/* inside the lab v2: captions + 2 large / 4 small */
+.lab-photos{grid-template-columns:repeat(12,1fr)}
+.lp{grid-column:span 3;position:relative}
+.lp-big{grid-column:span 6}
+.lp figcaption,.slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 13px;color:#fff;font-size:14px;font-weight:600;
+  background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.66));pointer-events:none}
+@media(max-width:900px){.lp{grid-column:span 6}}
+@media(max-width:760px){.lab-photos{grid-template-columns:1fr 1fr}.lp,.lp:last-child{grid-column:span 1}.lp-big{grid-column:span 2}}
+
+/* homepage slideshow */
+.inside-home{padding-top:24px}
+.inside-grid{display:grid;grid-template-columns:.42fr 1fr;gap:48px;align-items:center}
+.inside-grid .section-head{margin:0}
+.inside-grid .see-all{margin-top:14px}
+@media(max-width:860px){.inside-grid{grid-template-columns:1fr;gap:20px}}
+.slideshow{position:relative;aspect-ratio:3/2;border-radius:20px;overflow:hidden;background:#0b1220;
+  box-shadow:var(--shadow-up);border:1px solid var(--hairline)}
+.slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .9s ease}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.06);transition:transform 6s ease-out}
+.slide.on img{transform:none}
+.slide figcaption{font-size:15.5px;padding:48px 22px 40px}
+.ss-nav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;cursor:pointer;
+  background:rgba(255,255,255,.85);color:#14171F;font-size:24px;line-height:1;padding:0 0 3px;opacity:0;transition:opacity .2s,background .2s}
+.ss-prev{left:14px}.ss-next{right:14px}
+.slideshow:hover .ss-nav,.ss-nav:focus-visible{opacity:1}
+.ss-nav:hover{background:#fff}
+@media(hover:none){.ss-nav{opacity:.9}}
+.ss-dots{position:absolute;left:0;right:0;bottom:14px;display:flex;gap:7px;justify-content:center}
+.ss-dots button{width:8px;height:8px;border-radius:99px;border:none;padding:0;cursor:pointer;background:rgba(255,255,255,.5);transition:width .3s,background .3s}
+.ss-dots button.on{width:22px;background:#fff}
+@media(prefers-reduced-motion:reduce){.slide,.slide img{transition:none}.slide img{transform:none}}
