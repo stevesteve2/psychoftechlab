@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inside the Lab — Psychology of Technology Lab</title>
+<meta name="description" content="Photos from inside the Psychology of Technology Lab at Carnegie Mellon University.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap nav-inner">
+    <a class="logo" href="index.html"><span class="badge" aria-hidden="true"></span>Psychology of Technology Lab</a>
+    <div class="nav-links">
+      <a href="index.html#methods">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="people.html">People</a>
+      <a href="inside.html" class="active keep">Inside the Lab</a>
+      <a href="media.html">Media</a>
+      <a href="join.html" class="keep">Work With Us</a>
+      <button id="themeToggle" class="keep" aria-label="Toggle color theme" title="Switch light / dark">◐</button>
+    </div>
+  </div>
+</nav>
+
+
+<div class="wrap page-hero">
+  <div class="eyebrow">Inside the Lab</div>
+  <h1>Inside the lab</h1>
+</div>
+<section style="padding-top:28px">
+  <div class="wrap">
+    <div class="lab-photos">
+      <figure class="lp lp-wide"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"></figure>
+      <figure class="lp lp-tall"><img src="images/lab-steve.jpg" alt="Steve Rathje in the hallway of Newell-Simon Hall" loading="lazy" style="object-position:72% 30%"></figure>
+      <figure class="lp"><img src="images/lab-meeting.jpg" alt="A lab meeting" loading="lazy"></figure>
+      <figure class="lp"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"></figure>
+      <figure class="lp"><img src="images/lab-room.jpg" alt="Lab members around a table during a presentation" loading="lazy"></figure>
+    </div>
+    <p class="photo-credit">Photos: Carnegie Mellon University.
+      <a href="https://www.cmu.edu/news/stories/archives/2026/december/the-surprising-ways-social-media-and-ai-impact-users-on-and-offline" target="_blank" rel="noopener">Read CMU's profile of the lab →</a></p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap foot-grid">
+    <div>
+      <strong style="color:var(--ink)">Psychology of Technology Lab</strong><br>
+      Human-Computer Interaction Institute, Carnegie Mellon University<br>
+      5000 Forbes Avenue, Newell-Simon Hall, Pittsburgh, PA 15213<br>
+      <a href="mailto:srathje@andrew.cmu.edu">srathje@andrew.cmu.edu</a>
+    </div>
+    <div class="foot-links">
+      <a href="https://scholar.google.com/citations?user=tw5jvawAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://stevenrathje.com" target="_blank" rel="noopener">Steve's website</a>
+      <a href="https://www.hcii.cmu.edu/people/steve-rathje" target="_blank" rel="noopener">CMU faculty page</a>
+      <a href="https://www.tiktok.com/@stevepsychology" target="_blank" rel="noopener">@stevepsychology</a>
+    </div>
+  </div>
+</footer>
+<script>
+const root=document.documentElement;
+const saved=localStorage.getItem('ptl-theme');
+if(saved) root.dataset.theme=saved;
+document.getElementById('themeToggle').addEventListener('click',()=>{
+  const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+  root.dataset.theme=dark?'light':'dark';
+  localStorage.setItem('ptl-theme',root.dataset.theme);
+});
+// reveal cards and rows as they scroll into view
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+  root.classList.add('reveal-on');
+  const els=document.querySelectorAll('.lp,.method,.kp-card,.card,.bio,.pub,.vid,.tt,.podcast-banner,.media-list li');
+  const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}}),{rootMargin:'0px 0px -6% 0px'});
+  els.forEach(el=>{const sibs=[...el.parentNode.children];el.style.setProperty('--d',Math.min(sibs.indexOf(el),5)*60+'ms');el.classList.add('rv');ro.observe(el);});
+}
+</script>
+
+</body>
+</html>

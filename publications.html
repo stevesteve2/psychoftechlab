@@ -18,6 +18,7 @@
       <a href="index.html#methods">Research</a>
       <a href="publications.html" class="active keep">Publications</a>
       <a href="people.html">People</a>
+      <a href="inside.html">Inside the Lab</a>
       <a href="media.html">Media</a>
       <a href="join.html" class="keep">Work With Us</a>
       <button id="themeToggle" class="keep" aria-label="Toggle color theme" title="Switch light / dark">◐</button>
@@ -205,7 +206,7 @@ document.getElementById('themeToggle').addEventListener('click',()=>{
 // reveal cards and rows as they scroll into view
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
   root.classList.add('reveal-on');
-  const els=document.querySelectorAll('.method,.kp-card,.card,.bio,.pub,.vid,.tt,.podcast-banner,.media-list li');
+  const els=document.querySelectorAll('.lp,.method,.kp-card,.card,.bio,.pub,.vid,.tt,.podcast-banner,.media-list li');
   const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}}),{rootMargin:'0px 0px -6% 0px'});
   els.forEach(el=>{const sibs=[...el.parentNode.children];el.style.setProperty('--d',Math.min(sibs.indexOf(el),5)*60+'ms');el.classList.add('rv');ro.observe(el);});
 }

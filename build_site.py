@@ -350,6 +350,26 @@ JOIN_BODY = """
 </section>
 """
 
+INSIDE_BODY = """
+<div class="wrap page-hero">
+  <div class="eyebrow">Inside the Lab</div>
+  <h1>Inside the lab</h1>
+</div>
+<section style="padding-top:28px">
+  <div class="wrap">
+    <div class="lab-photos">
+      <figure class="lp lp-wide"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"></figure>
+      <figure class="lp lp-tall"><img src="images/lab-steve.jpg" alt="Steve Rathje in the hallway of Newell-Simon Hall" loading="lazy" style="object-position:72% 30%"></figure>
+      <figure class="lp"><img src="images/lab-meeting.jpg" alt="A lab meeting" loading="lazy"></figure>
+      <figure class="lp"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"></figure>
+      <figure class="lp"><img src="images/lab-room.jpg" alt="Lab members around a table during a presentation" loading="lazy"></figure>
+    </div>
+    <p class="photo-credit">Photos: Carnegie Mellon University.
+      <a href="https://www.cmu.edu/news/stories/archives/2026/december/the-surprising-ways-social-media-and-ai-impact-users-on-and-offline" target="_blank" rel="noopener">Read CMU's profile of the lab →</a></p>
+  </div>
+</section>
+"""
+
 page("index.html", "Psychology of Technology Lab — Carnegie Mellon University",
      "The Psychology of Technology Lab at Carnegie Mellon University, led by Steve Rathje, studies how social media and AI shape belief, emotion, and division.",
      INDEX_BODY.replace("__KP_GRID__", KP_GRID), INDEX_SCRIPT + KP_TAP_JS)
@@ -382,4 +402,7 @@ page("media.html", "Media — Psychology of Technology Lab",
 page("join.html", "Work With Us — Psychology of Technology Lab",
      "Join the Psychology of Technology Lab: PhD, research assistant, and collaboration opportunities.",
      JOIN_BODY)
+page("inside.html", "Inside the Lab — Psychology of Technology Lab",
+     "Photos from inside the Psychology of Technology Lab at Carnegie Mellon University.",
+     INSIDE_BODY)
 print("done")
