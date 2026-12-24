@@ -5,6 +5,9 @@ import pathlib
 
 ROOT = pathlib.Path(__file__).parent
 HEAD = (ROOT / "_head.tmpl").read_text()
+# version the stylesheet link so browsers never show a page with an out-of-date cached style.css
+import hashlib
+HEAD = HEAD.replace('href="style.css"', 'href="style.css?v=' + hashlib.md5((ROOT / "style.css").read_bytes()).hexdigest()[:8] + '"')
 NAV = (ROOT / "_nav.tmpl").read_text()
 FOOT = (ROOT / "_foot.tmpl").read_text()
 
