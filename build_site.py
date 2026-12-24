@@ -391,7 +391,8 @@ JOIN_BODY = """
       <div class="card">
         <h3>Undergrad &amp; masters students</h3>
         <p>We also frequently work with undergrads and masters students as research assistants.
-           They are assigned to work with a grad student. If you are interested in working with me,
+           Undergrad and masters students typically work closely with a grad student and help with a
+           current project led by a grad student. If you are interested in working with me,
            <a href="mailto:srathje@andrew.cmu.edu">email me</a> or one of my
            <a href="people.html">current grad students</a>.</p>
       </div>
