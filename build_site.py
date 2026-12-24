@@ -186,9 +186,9 @@ PEOPLE_BODY = """
            Department of Social and Decision Sciences. Previously, he was an NSF postdoctoral fellow
            at NYU. He received his PhD from the University of Cambridge, where he was a Gates
            Cambridge Scholar. Before that, he studied Psychology and Symbolic Systems as an
-           undergraduate at Stanford University. He has published more than 40 academic papers on
+           undergraduate at Stanford University. He has published more than 45 academic papers on
            the psychology of technology in journals such as Nature, Science, and PNAS, and has
-           received more than $3.5 million in grant funding for his work. He was included on the
+           received more than $4 million in grant funding for his work. He was included on the
            2025 Forbes 30 Under 30 list, received the SAGE Emerging Scholar Award from the Society
            for Personality and Social Psychology in 2026, and was named a Rising Star by the
            Association for Psychological Science in 2024. His dissertation received the Psychology
