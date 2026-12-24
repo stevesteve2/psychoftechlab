@@ -87,7 +87,7 @@ AI = "".join([
      "Ye, Ibrahim, Bo, Cheng, Mattsson, Vennemeyer, Kraut &amp; Rathje — under revision at FAccT"),
  pub("Nature · 2026", "Artificial intelligence and the future of public opinion research", "",
      "Hillygus, Rothschild, Clinton, Barari, Buskirk, Kreuter, Marlar, Rathje &amp; Shaw — Nature"),
- pub("CHB · In press", "Perceived (mis)alignment in generative artificial intelligence varies across cultures", "",
+ pub("CHB · 2026", "Perceived (mis)alignment in generative artificial intelligence varies across cultures", "",
      "Globig, Xu, Rathje &amp; Van Bavel — Computers in Human Behavior"),
  pub("NHB · 2026", "A reporting checklist for LLMs in behavioural science", "",
      "Feuerriegel, Barrie, Crockett, Globig, McLoughlin, Mirea, Spirling, Yang, … Rathje &amp; Ribeiro — Nature Human Behaviour"),
@@ -380,11 +380,11 @@ INSIDE_BODY = """
   <div class="wrap">
     <div class="lab-photos">
       <figure class="lp lp-big"><img src="images/lab-1on1.jpg" alt="Steve Rathje talking with a PhD student across a desk" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
-      <figure class="lp lp-big"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"></figure>
+      <figure class="lp lp-big"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
       <figure class="lp"><img src="images/lab-meeting.jpg" alt="A lab meeting" loading="lazy"><figcaption>Weekly lab meeting</figcaption></figure>
       <figure class="lp"><img src="images/lab-theater.jpg" alt="Lab members holding up programs at a musical" loading="lazy" style="object-position:50% 40%"><figcaption>Lab theater trip</figcaption></figure>
       <figure class="lp"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"></figure>
-      <figure class="lp"><img src="images/lab-room.jpg" alt="Lab members around a table during a presentation" loading="lazy"></figure>
+      <figure class="lp"><img src="images/lab-room.jpg" alt="Lab members around a table during a presentation" loading="lazy"><figcaption>Weekly lab meeting</figcaption></figure>
     </div>
     <p class="photo-credit">Some photos by Carnegie Mellon University.
       <a href="https://www.cmu.edu/news/stories/archives/2026/december/the-surprising-ways-social-media-and-ai-impact-users-on-and-offline" target="_blank" rel="noopener">Read CMU's profile of the lab →</a></p>
