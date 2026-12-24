@@ -620,3 +620,4 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 .goals-live.on li::after{left:54px;bottom:7px;height:2px;border-radius:2px;opacity:.7}
 @keyframes goalbar{from{width:0}to{width:calc(100% - 70px)}}
 .goals-live.on.paused li.active::after{width:calc(100% - 70px)}
+.goals-live.on li::after{display:none}
