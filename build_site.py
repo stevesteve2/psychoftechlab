@@ -428,6 +428,7 @@ INSIDE_BODY = """
 GRANTS_BODY = """
 <div class="wrap page-hero">
   <h1>Current grants and projects</h1>
+  <p>These are the main grants funding the lab's current work:</p>
 </div>
 <section style="padding-top:28px">
   <div class="wrap">
