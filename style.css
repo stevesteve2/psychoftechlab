@@ -625,3 +625,5 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 .about-links a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--hairline);text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}
 .about-links a:hover{color:var(--accent);text-decoration-color:var(--accent)}
 .about-links span{margin:0 10px;opacity:.6}
+.hero .eyebrow{font-size:13.5px;letter-spacing:.06em}
+@media(min-width:1000px){.hero .eyebrow{white-space:nowrap}}
