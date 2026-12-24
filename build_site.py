@@ -405,7 +405,7 @@ INSIDE_BODY = """
 <div class="wrap page-hero">
   <div class="eyebrow">Inside the Lab</div>
   <h1>Inside the lab</h1>
-  <p>Our lab holds weekly lab meetings, weekly 1:1 meetings with PhD students, and holds social
+  <p>Our lab holds weekly lab meetings, weekly 1:1 meetings with PhD students, and social
      events, such as trips to the theater. We are a highly collaborative lab and believe in the
      importance of building a positive and cohesive lab community.</p>
 </div>
