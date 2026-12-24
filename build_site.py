@@ -299,6 +299,21 @@ MEDIA_BODY = """
       <span class="podcast-title">Freakonomics Radio</span>
       <span class="podcast-sub">"Why Is U.S. Media So Negative?" — listen&nbsp;→</span>
     </a>
+    <a class="podcast-banner" href="https://podcasts.apple.com/us/podcast/curing-brainrot/id1508035243?i=1000783864613" target="_blank" rel="noopener">
+      <span class="podcast-eyebrow">Podcast</span>
+      <span class="podcast-title">Andrew Yang Podcast</span>
+      <span class="podcast-sub">"Curing Brainrot" — listen&nbsp;→</span>
+    </a>
+    <a class="podcast-banner" href="https://caitlinbegg.substack.com/p/psychology-of-ai-with-professor-steve-dda" target="_blank" rel="noopener">
+      <span class="podcast-eyebrow">Podcast</span>
+      <span class="podcast-title">Hypercommunication with Caitlin Begg</span>
+      <span class="podcast-sub">"Psychology of AI" — listen&nbsp;→</span>
+    </a>
+    <a class="podcast-banner" href="https://caitlinbegg.substack.com/p/psychology-of-virality-with-professor-3de" target="_blank" rel="noopener">
+      <span class="podcast-eyebrow">Podcast</span>
+      <span class="podcast-title">Hypercommunication with Caitlin Begg</span>
+      <span class="podcast-sub">"Psychology of Virality" — listen&nbsp;→</span>
+    </a>
     <a class="podcast-banner" href="https://open.spotify.com/episode/7CoKK7v3p1kAYAwRi3tPXU" target="_blank" rel="noopener">
       <span class="podcast-eyebrow">Podcast</span>
       <span class="podcast-title">Stanford Psychology Podcast</span>
