@@ -639,3 +639,15 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 .more-links a i{font-style:normal;color:var(--accent);transition:transform .2s}
 .more-links a:hover{transform:translateY(-3px);box-shadow:var(--shadow-up);border-color:color-mix(in srgb,var(--accent) 35%,var(--hairline));color:var(--accent)}
 .more-links a:hover i{transform:translateX(4px)}
+
+/* smaller publication cards */
+.kp-grid{gap:18px}
+.kp-card{padding:14px 14px 16px}
+.kp-card .kp-fig{padding:6px;margin-bottom:12px}
+.kp-card .kp-fig img{height:120px}
+.kp-card .kp-venue{font-size:10.5px;margin-bottom:5px}
+.kp-card .kp-title{font-size:16.5px;line-height:1.25;margin-bottom:6px}
+.kp-card .kp-authors{font-size:12.5px;line-height:1.5;margin-bottom:12px}
+.abs-btn{font-size:11px;padding:6px 14px}
+.kp-abs-panel{padding:14px 16px}
+.kp-abs-panel p{font-size:12.5px;line-height:1.55}

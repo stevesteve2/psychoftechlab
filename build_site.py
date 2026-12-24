@@ -142,16 +142,12 @@ OTHER = "".join([
 
 PUBS_BODY = f"""
 <div class="wrap page-hero">
-  <div class="eyebrow">Publications</div>
-  <h1>Key Publications</h1>
+  <h1>Publications</h1>
   <p>All publications and preprints on
      <a href="https://scholar.google.com/citations?user=tw5jvawAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
 </div>
 <section style="padding-top:36px">
   <div class="wrap">
-    <div class="kp-grid" style="margin-bottom:72px">
-{KP_GRID}
-    </div>
     <div class="filter-pills" role="tablist" aria-label="Filter publications">
       <button data-f="all" class="active">All</button>
       <button data-f="social">Social Media</button>
