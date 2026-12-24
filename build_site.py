@@ -537,7 +537,7 @@ if ONE_PAGE:
          "The Psychology of Technology Lab at Carnegie Mellon University, led by Steve Rathje, studies how social media and AI shape belief, emotion, and division.",
          ONE_BODY, INDEX_SCRIPT + KP_TAP_JS + PUBS_SCRIPT + SPY)
     _h = (ROOT / "index.html").read_text()
-    _h = _h.replace('href="index.html#methods"', 'href="#methods"').replace('href="index.html"', 'href="#top"')
+    _h = _h.replace('href="index.html#', 'href="#').replace('href="index.html"', 'href="#top"')
     for f, anc in ANCHORS.items(): _h = _h.replace(f'href="{f}"', f'href="#{anc}"')
     _h = _h.replace("<body>", '<body class="onepage">', 1)
     (ROOT / "index.html").write_text(_h)
