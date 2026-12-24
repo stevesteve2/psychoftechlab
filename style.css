@@ -690,3 +690,44 @@ body>section:last-of-type{flex:1}
 .method .links a{font-weight:600}
 .method .venue,.kp-card .kp-venue{display:block;font-size:10.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
 .method .venue{margin:3px 0 13px}
+
+/* ===== formatting pass: one rhythm, one heading scale, one link style ===== */
+/* section titles: every top-level section uses the same size */
+.section-head h2,#methods .section-head h2,.page-hero h1,.page-hero .sec-title{font-size:clamp(28px,3.3vw,38px);letter-spacing:-.02em;line-height:1.12;margin:0}
+.section-head{margin-bottom:28px;max-width:none}
+/* sub-headings inside a section */
+h2.sub,.pub-group h2,.affiliates h2{font-size:23px;letter-spacing:-.01em;margin:0 0 16px}
+.section-head:has(h2.sub){margin-bottom:0}
+.pub-group h2{margin-bottom:6px}
+/* card titles */
+.method h3,.card h3{font-size:21px;line-height:1.22}
+.bio h3{font-size:23px}
+/* spacing: each section starts the same distance below the last */
+.onepage section{padding:0}
+.onepage #inside,.onepage #methods,.onepage #key-pubs,.onepage .page-sec{padding-top:96px}
+.onepage .page-sec .page-hero{padding:0 24px}
+.onepage .page-sec .page-hero p{margin-top:14px}
+.onepage .page-sec>section{padding:28px 0 0}
+.onepage .page-sec:last-of-type{padding-bottom:96px}
+.onepage .hero{padding-bottom:24px}
+.onepage .inside-home{padding-top:72px}
+.pub-group{margin-bottom:0}
+.pub-cols{row-gap:40px}
+.more-btn{margin-top:32px;text-align:left}
+.bio:first-child{padding-top:8px}
+.affiliates{padding-top:36px}
+.photo-credit{margin-top:14px}
+.cta-row{margin-top:28px}
+.feature{margin-bottom:48px}
+.press-logos{margin-bottom:48px !important}
+.video-grid,.tiktok-grid{margin-bottom:20px}
+.media-list{margin-bottom:0 !important}
+.onepage .more-btn[style]{margin-bottom:48px !important}
+.podcast-banner:last-of-type{margin-bottom:48px}
+body.onepage>section:last-of-type{flex:none}
+.video-grid,.tiktok-grid{margin-bottom:48px}
+.tiktok-grid{margin-bottom:20px}
+.section-head:has(h2.sub)+*{margin-top:0}
+h2.sub{margin-bottom:18px}
+#join .cards{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){#join .cards{grid-template-columns:1fr}}

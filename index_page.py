@@ -61,7 +61,7 @@ INDEX_BODY = """
     <div class="methods">
       <div class="method">
         <div class="micon-frame"><canvas id="mData" width="220" height="150"></canvas></div>
-        <h3>Big Data Analysis</h3>
+        <h3>Big data analysis</h3>
         <div class="links"><span class="links-label">Example publications</span>
           <a href="https://doi.org/10.1073/pnas.2024292118" target="_blank" rel="noopener">Out-group animosity drives engagement on social media</a>
           <span class="venue">PNAS</span>
@@ -73,7 +73,7 @@ INDEX_BODY = """
       </div>
       <div class="method">
         <div class="micon-frame"><canvas id="mRct" width="220" height="150"></canvas></div>
-        <h3>Lab &amp; Field Experiments</h3>
+        <h3>Lab &amp; field experiments</h3>
         <div class="links"><span class="links-label">Example publications</span>
           <a href="https://osf.io/preprints/psyarxiv/vmyek_v1" target="_blank" rel="noopener">The impact of sycophantic AI on attitudes and decisions</a>
           <span class="venue">Invited revision, Nature Human Behaviour</span>
@@ -85,7 +85,7 @@ INDEX_BODY = """
       </div>
       <div class="method">
         <div class="micon-frame"><canvas id="mGlobe" width="220" height="150"></canvas></div>
-        <h3>Global Studies</h3>
+        <h3>Global studies</h3>
         <div class="links"><span class="links-label">Example publications</span>
           <a href="https://osf.io/preprints/psyarxiv/ujtxa_v1" target="_blank" rel="noopener">Testing the causal impact of social media reduction around the globe</a>
           <span class="venue">In Principle Acceptance of Registered Report, Nature</span>
