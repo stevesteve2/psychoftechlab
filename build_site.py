@@ -234,7 +234,7 @@ PEOPLE_BODY = """
       <div class="avatar">CW</div>
       <div>
         <h3>Changyang Wu</h3>
-        <div class="role">Affiliated Graduate Student</div>
+        <div class="role">PhD Student</div>
         <p><!-- EDIT: add Changyang's background and interests --></p>
       </div>
     </div>
