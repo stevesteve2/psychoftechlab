@@ -621,3 +621,7 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 @keyframes goalbar{from{width:0}to{width:calc(100% - 70px)}}
 .goals-live.on.paused li.active::after{width:calc(100% - 70px)}
 .goals-live.on li::after{display:none}
+.about-links{font-size:14px;color:var(--muted);padding-left:16px}
+.about-links a{color:var(--muted);text-decoration:underline;text-decoration-color:var(--hairline);text-underline-offset:3px;transition:color .15s,text-decoration-color .15s}
+.about-links a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.about-links span{margin:0 10px;opacity:.6}

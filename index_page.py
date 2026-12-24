@@ -37,8 +37,7 @@ INDEX_BODY = """
           <li tabindex="0"><span><b>communicate</b> our scientific results to impact the real world</span></li>
         </ol>
       </div>
-      <p class="see-all"><a href="https://www.cmu.edu/news/stories/archives/2026/december/the-surprising-ways-social-media-and-ai-impact-users-on-and-offline" target="_blank" rel="noopener">Read a profile of our work →</a></p>
-      <p class="see-all"><a href="inside.html">See more of the lab →</a></p>
+      <p class="about-links"><a href="https://www.cmu.edu/news/stories/archives/2026/december/the-surprising-ways-social-media-and-ai-impact-users-on-and-offline" target="_blank" rel="noopener">Read a profile of our work</a><span>·</span><a href="inside.html">See more of the lab</a></p>
     </div>
     <div class="slideshow" aria-roledescription="carousel" aria-label="Photos from inside the lab">
       <figure class="slide on"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab"><figcaption>Weekly lab meeting</figcaption></figure>
