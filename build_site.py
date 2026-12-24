@@ -249,8 +249,11 @@ PEOPLE_BODY = """
     <div class="affiliates">
       <h2>Research Assistants and Lab Affiliates</h2>
       <ul class="aff-list">
-        <li>Johnny Yao</li>
-        <li>Meghna Adduri</li>
+        <li><b>Victoria Oldemburgo de Mello</b><span>Affiliated Postdoc</span></li>
+        <li><b>Yutong Zhang</b><span>Affiliated Graduate Student</span></li>
+        <li><b>Connor Leshner</b><span>Affiliated Graduate Student</span></li>
+        <li><b>Johnny Yao</b><span>Undergraduate Research Assistant</span></li>
+        <li><b>Meghna Adduri</b><span>Undergraduate Research Assistant</span></li>
       </ul>
     </div>
   </div>
