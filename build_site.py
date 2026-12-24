@@ -387,18 +387,17 @@ GRANTS_BODY = """
       <div class="card">
         <div class="kp-venue">National Science Foundation · 2026–2029</div>
         <h3>Understanding the Impact of Overly Agreeable AI Chatbots</h3>
-        <p>This project examines why people are drawn to overly agreeable chatbots, measures the
-           long-term consequences of repeated interaction with these chatbots on attitudes and
-           decisions, and explores how to design neutral AI chatbots that improve decision-making
-           but are still enjoyable to use.</p>
+        <p>This three year grant uses longitudinal field experiments using browser extensions to
+           test the causal impact of making chatbots less sycophantic.</p>
         <p class="grant-people">PI: Steve Rathje. Co-Is: Robert Kraut and Jay J. Van Bavel.</p>
         <div class="links"><a href="https://www.nsf.gov/awardsearch/showAward?AWD_ID=2616250" target="_blank" rel="noopener">View the NSF award →</a></div>
       </div>
       <div class="card">
         <div class="kp-venue">Huo Family Foundation Junior Faculty Grant · 2026</div>
         <h3>A longitudinal RCT testing the causal impact of AI chatbot affordances on mental health</h3>
-        <p>Longitudinal field experiments to test the causal impact of specific chatbot behaviors
-           on mental health and social behavior.</p>
+        <p>This three year grant uses longitudinal field experiments to test the impact of certain
+           chatbot behaviors (including sycophancy, personalization, and lack of friction) on mental
+           health and social behaviors.</p>
         <p class="grant-people">PI: Steve Rathje.</p>
         <div class="links"><a href="https://huofamilyfoundation.org/our-grants/junior-faculty-research-grants/" target="_blank" rel="noopener">Huo Family Foundation Junior Faculty Research Grants →</a></div>
       </div>
