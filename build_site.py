@@ -300,8 +300,8 @@ MEDIA_BODY = """
         <figcaption><b>Andrew Yang Podcast</b> <span>— Curing Brainrot</span></figcaption>
       </figure>
       <figure class="vid">
-        <iframe src="https://www.youtube.com/embed/YrDV7NS4Ze0" title="Andrew Yang Podcast: The Science Behind Why Social Media Makes Us Miserable" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-        <figcaption><b>Andrew Yang Podcast</b> <span>— The Science Behind Why Social Media Makes Us Miserable</span></figcaption>
+        <iframe src="https://www.youtube.com/embed/9uNoCf8GiY8?start=3357" title="The Downside with Gianmarco Soresi: The Stanford Podcast Experiment" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <figcaption><b>The Downside with Gianmarco Soresi</b> <span>— The Stanford Podcast Experiment</span></figcaption>
       </figure>
       <figure class="vid">
         <iframe src="https://www.youtube.com/embed/QqFkGhDovF8" title="Hypercommunication with Caitlin Begg: Psychology of AI" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
@@ -323,10 +323,10 @@ MEDIA_BODY = """
       <span class="podcast-title">Stanford Psychology Podcast</span>
       <span class="podcast-sub">listen on Spotify&nbsp;→</span>
     </a>
-    <a class="podcast-banner" href="https://www.youtube.com/watch?v=9uNoCf8GiY8&t=3357s" target="_blank" rel="noopener">
+    <a class="podcast-banner" href="https://www.youtube.com/watch?v=YrDV7NS4Ze0" target="_blank" rel="noopener">
       <span class="podcast-eyebrow">Podcast</span>
-      <span class="podcast-title">The Downside with Gianmarco Soresi</span>
-      <span class="podcast-sub">"The Stanford Podcast Experiment" — watch on YouTube&nbsp;→</span>
+      <span class="podcast-title">Andrew Yang Podcast</span>
+      <span class="podcast-sub">"The Science Behind Why Social Media Makes Us Miserable" — watch on YouTube&nbsp;→</span>
     </a>
 
     
