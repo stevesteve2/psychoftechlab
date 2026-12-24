@@ -102,7 +102,7 @@ AI = "".join([
      "Wu, Ng, Ye, Zhang, He, Wallis &amp; Rathje — preprint"),
  pub("Nature · 2026", "Artificial intelligence and the future of public opinion research", "",
      "Hillygus, Rothschild, Clinton, Barari, Buskirk, Kreuter, Marlar, Rathje &amp; Shaw — Nature"),
- pub("CHB · 2026", "Perceived (mis)alignment in generative artificial intelligence varies across cultures", "",
+ pub("CHB · 2026", "Perceived (mis)alignment in generative artificial intelligence varies across countries", "https://doi.org/10.1016/j.chb.2026.109270",
      "Globig, Xu, Rathje &amp; Van Bavel — Computers in Human Behavior"),
  pub("NHB · 2026", "A reporting checklist for LLMs in behavioural science", "",
      "Feuerriegel, Barrie, Crockett, Globig, McLoughlin, Mirea, Spirling, Yang, … Rathje &amp; Ribeiro — Nature Human Behaviour"),
