@@ -6,7 +6,7 @@ INDEX_BODY = """
   <div class="hero-grid hero-v2">
     <div>
       <div class="eyebrow pop p1">Carnegie Mellon University · Human-Computer Interaction Institute</div>
-      <h1 class="lab-title pop p2">The Psychology of Technology&nbsp;Lab.</h1>
+      <h1 class="lab-title pop p2">The Psychology of Technology&nbsp;Lab</h1>
       <p class="lede pop p3">We study how emerging technologies, such as <strong>social media</strong> and
         <strong>AI</strong>, impact us, building on theory and methods from psychology.</p>
       <p class="director pop p4">Principal Investigator: <strong>Steve Rathje</strong>, Assistant Professor,
