@@ -215,10 +215,6 @@ PEOPLE_BODY = """
       <div>
         <h3>Meryl Ye</h3>
         <div class="role">PhD Student (2024–)</div>
-        <p>Meryl is a doctoral student and Carnegie Mellon Samson Graduate Fellow. Her research
-           examines human–AI interaction, including the psychological consequences of AI sycophancy —
-           she is a co-author on the lab's sycophantic AI paper.
-           <!-- EDIT: add Meryl's background, prior degrees, and interests --></p>
       </div>
     </div>
     <div class="bio">
@@ -226,8 +222,6 @@ PEOPLE_BODY = """
       <div>
         <h3>Kevin Hernandez</h3>
         <div class="role">PhD Student (2026–)</div>
-        <p>Kevin is an incoming doctoral student studying the psychology of emerging technologies.
-           <!-- EDIT: add Kevin's background and interests --></p>
       </div>
     </div>
     <div class="bio">
@@ -235,7 +229,6 @@ PEOPLE_BODY = """
       <div>
         <h3>Changyang Wu</h3>
         <div class="role">PhD Student (2026–)</div>
-        <p><!-- EDIT: add Changyang's background and interests --></p>
       </div>
     </div>
     <div class="bio">
@@ -243,7 +236,6 @@ PEOPLE_BODY = """
       <div>
         <h3>Yutong Zhang</h3>
         <div class="role">Affiliated Graduate Student</div>
-        <p><!-- EDIT: add Yutong's background and interests --></p>
       </div>
     </div>
     <div class="bio">
@@ -251,7 +243,6 @@ PEOPLE_BODY = """
       <div>
         <h3>Victoria Oldemburgo de Mello</h3>
         <div class="role">Affiliated Postdoc</div>
-        <p><!-- EDIT: add Victoria's background and interests --></p>
       </div>
     </div>
   </div>
