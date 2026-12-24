@@ -28,13 +28,13 @@ INDEX_BODY = """
   <div class="wrap inside-grid">
     <div class="section-head">
       <h2>About</h2>
-      <div class="lab-goals">
+      <div class="lab-goals goals-live">
         <p>The goal of the Psychology of Technology Lab is to:</p>
         <ol type="a">
-          <li>conduct rigorous research to help understand how emerging technologies impact important
-              psychological variables, such as polarization and well-being</li>
-          <li>train the next generation of scientists</li>
-          <li>communicate our scientific results to impact the real world</li>
+          <li tabindex="0"><span><b>conduct rigorous research</b> to help understand how emerging technologies impact
+              important psychological variables, such as polarization and well-being</span></li>
+          <li tabindex="0"><span><b>train</b> the next generation of scientists</span></li>
+          <li tabindex="0"><span><b>communicate</b> our scientific results to impact the real world</span></li>
         </ol>
       </div>
       <p class="see-all"><a href="https://www.cmu.edu/news/stories/archives/2026/december/the-surprising-ways-social-media-and-ai-impact-users-on-and-offline" target="_blank" rel="noopener">Read a profile of our work →</a></p>
@@ -108,13 +108,31 @@ INDEX_BODY = """
     <div class="kp-grid">
 __KP_GRID__
     </div>
-    <p class="see-all"><a href="publications.html">All publications, by topic →</a></p>
+    <p class="see-all"><a href="publications.html">Check out all our publications →</a></p>
   </div>
 </section>
 """
 
 INDEX_SCRIPT = """
 <script>
+// ===== lab goals: one is in focus at a time; hover, tap or tab to pick one =====
+(function(){
+  const box=document.querySelector('.goals-live'); if(!box) return;
+  const items=[...box.querySelectorAll('li')], DUR=4200; let i=0, timer=null;
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce) return;                      // stays a plain list
+  box.classList.add('on');
+  const go=n=>{i=(n+items.length)%items.length; items.forEach((el,k)=>{el.classList.remove('active'); if(k===i){void el.offsetWidth; el.classList.add('active');}});};
+  const stop=()=>{clearInterval(timer);timer=null;box.classList.add('paused');};
+  const start=()=>{box.classList.remove('paused'); if(!timer) timer=setInterval(()=>go(i+1),DUR);};
+  items.forEach((el,k)=>{el.addEventListener('mouseenter',()=>{stop();go(k);box.classList.add('paused');});
+    el.addEventListener('focus',()=>{stop();go(k);box.classList.add('paused');});
+    el.addEventListener('click',()=>{stop();go(k);box.classList.add('paused');});});
+  box.addEventListener('mouseleave',()=>{go(i);start();}); box.addEventListener('focusout',start);
+  document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+  go(0); start();
+})();
+
 // ===== photo slideshow: rotates on its own, pauses on hover/focus =====
 (function(){
   const ss=document.querySelector('.slideshow'); if(!ss) return;

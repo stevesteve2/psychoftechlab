@@ -602,3 +602,21 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 .inside-grid .section-head h2{margin-bottom:16px}
 .inside-grid .lab-goals{font-size:16.5px;margin-bottom:20px;max-width:none}
 .inside-grid .section-head .lab-goals p{color:var(--ink)}
+
+/* homepage goals: one in focus at a time */
+.goals-live li b{font-weight:600;color:var(--ink)}
+.goals-live.on ol{gap:8px}
+.goals-live.on li{padding:13px 16px 15px 54px;border-radius:14px;border:1px solid transparent;cursor:pointer;overflow:hidden;
+  opacity:.5;transition:opacity .45s,background .45s,border-color .45s,box-shadow .45s,transform .45s cubic-bezier(.2,.7,.3,1)}
+.goals-live.on li::before{left:14px;top:14px;transition:background .45s,color .45s}
+.goals-live.on li.active{opacity:1;background:var(--surface);border-color:var(--hairline);box-shadow:var(--shadow-up);transform:translateX(8px)}
+.goals-live.on li.active::before{background:var(--accent);color:#fff}
+.goals-live.on li::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--accent);border-radius:0 3px 3px 0}
+.goals-live.on li.active::after{animation:goalbar 4.2s linear forwards}
+.goals-live.on.paused li.active::after{animation:none;width:100%}
+@keyframes goalbar{from{width:0}to{width:100%}}
+.goals-live.on li:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.goals-live li{border:1px solid transparent;border-radius:14px}
+.goals-live.on li::after{left:54px;bottom:7px;height:2px;border-radius:2px;opacity:.7}
+@keyframes goalbar{from{width:0}to{width:calc(100% - 70px)}}
+.goals-live.on.paused li.active::after{width:calc(100% - 70px)}

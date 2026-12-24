@@ -412,15 +412,6 @@ INSIDE_BODY = """
 </div>
 <section style="padding-top:28px">
   <div class="wrap">
-    <div class="lab-goals">
-      <p>The goal of the Psychology of Technology Lab is to:</p>
-      <ol type="a">
-        <li>conduct rigorous research to help understand how emerging technologies impact important
-            psychological variables, such as polarization and well-being</li>
-        <li>train the next generation of scientists</li>
-        <li>communicate our scientific results to impact the real world</li>
-      </ol>
-    </div>
     <div class="lab-photos">
       <figure class="lp lp-big"><img src="images/lab-1on1.jpg" alt="Steve Rathje talking with a PhD student across a desk" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
       <figure class="lp lp-big"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"><figcaption>Weekly lab meeting</figcaption></figure>
