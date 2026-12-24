@@ -400,10 +400,10 @@ INSIDE_BODY = """
   <div class="wrap">
     <div class="lab-photos">
       <figure class="lp lp-big"><img src="images/lab-1on1.jpg" alt="Steve Rathje talking with a PhD student across a desk" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
-      <figure class="lp lp-big"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
+      <figure class="lp lp-big"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab" loading="lazy"><figcaption>Weekly lab meeting</figcaption></figure>
       <figure class="lp"><img src="images/lab-meeting.jpg" alt="A lab meeting" loading="lazy"><figcaption>Weekly lab meeting</figcaption></figure>
       <figure class="lp"><img src="images/lab-theater.jpg" alt="Lab members holding up programs at a musical" loading="lazy" style="object-position:50% 40%"><figcaption>Lab theater trip</figcaption></figure>
-      <figure class="lp"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"></figure>
+      <figure class="lp"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
       <figure class="lp"><img src="images/lab-room.jpg" alt="Lab members around a table during a presentation" loading="lazy"><figcaption>Weekly lab meeting</figcaption></figure>
     </div>
     <p class="photo-credit">Some photos by Carnegie Mellon University.

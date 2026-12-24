@@ -32,11 +32,11 @@ INDEX_BODY = """
       <p class="see-all"><a href="inside.html">See more of the lab →</a></p>
     </div>
     <div class="slideshow" aria-roledescription="carousel" aria-label="Photos from inside the lab">
-      <figure class="slide on"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
+      <figure class="slide on"><img src="images/lab-conversation.jpg" alt="Steve Rathje talking with a student at a laptop in the lab"><figcaption>Weekly lab meeting</figcaption></figure>
       <figure class="slide"><img loading="lazy" src="images/lab-meeting.jpg" alt="A lab meeting"><figcaption>Weekly lab meeting</figcaption></figure>
       <figure class="slide"><img src="images/lab-1on1.jpg" alt="Steve Rathje talking with a PhD student across a desk" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
       <figure class="slide"><img src="images/lab-theater.jpg" alt="Lab members holding up programs at a musical" loading="lazy" style="object-position:50% 40%"><figcaption>Lab theater trip</figcaption></figure>
-      <figure class="slide"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"></figure>
+      <figure class="slide"><img src="images/lab-whiteboard.jpg" alt="Steve Rathje writing on a whiteboard" loading="lazy"><figcaption>Weekly 1:1 meeting with PhD student</figcaption></figure>
       <figure class="slide"><img src="images/lab-room.jpg" alt="Lab members around a table during a presentation" loading="lazy"><figcaption>Weekly lab meeting</figcaption></figure>
       <button class="ss-nav ss-prev" type="button" aria-label="Previous photo">‹</button>
       <button class="ss-nav ss-next" type="button" aria-label="Next photo">›</button>
