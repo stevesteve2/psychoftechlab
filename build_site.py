@@ -46,7 +46,7 @@ def page(fname, title, desc, body, extra_script=""):
 <body>
 {nav}
 {body}
-{next_band(fname)}{FOOT}{extra_script}
+{FOOT}{extra_script}
 </body>
 </html>"""
     (ROOT / fname).write_text(html)
@@ -502,4 +502,37 @@ page("inside.html", "Inside the Lab — Psychology of Technology Lab",
 page("grants.html", "Current Grants and Projects — Psychology of Technology Lab",
      "Current grants and projects at the Psychology of Technology Lab at Carnegie Mellon University.",
      GRANTS_BODY)
+
+# ---------------------------------------------------------------- one-page preview
+# Everything on a single scrolling page (onepage.html). The separate pages above are untouched,
+# so going back is just not using this file.
+import re as _re
+def _sec(anchor, body):
+    body = _re.sub(r"<h1>(.*?)</h1>", r'<h2 class="sec-title">\1</h2>', body, flags=_re.S)
+    return f'<div class="page-sec" id="{anchor}">\n{body}\n</div>\n'
+ONE_BODY = (INDEX_BODY.replace("__KP_GRID__", KP_GRID) + _sec("publications", PUBS_BODY) + _sec("grants", GRANTS_BODY)
+            + _sec("people", PEOPLE_BODY) + _sec("inside-lab", INSIDE_BODY) + _sec("media", MEDIA_BODY) + _sec("join", JOIN_BODY))
+SPY = """
+<script>
+// highlight the nav link for the section in view
+(function(){
+  const links=[...document.querySelectorAll('.nav-menu a[href^="#"]')];
+  const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+  const secs=[...map.keys()].map(id=>document.getElementById(id)).filter(Boolean);
+  const set=()=>{let cur=null; const y=window.scrollY+120;
+    secs.forEach(s=>{if(s.getBoundingClientRect().top+window.scrollY<=y) cur=s.id;});
+    links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));};
+  addEventListener('scroll',set,{passive:true}); set();
+})();
+</script>"""
+page("onepage.html", "Psychology of Technology Lab — Carnegie Mellon University",
+     "The Psychology of Technology Lab at Carnegie Mellon University, led by Steve Rathje, studies how social media and AI shape belief, emotion, and division.",
+     ONE_BODY, INDEX_SCRIPT + KP_TAP_JS + PUBS_SCRIPT + SPY)
+_h = (ROOT / "onepage.html").read_text()
+for a, b in (('href="index.html#methods"', 'href="#methods"'), ('href="index.html"', 'href="#top"'), ('href="publications.html"', 'href="#publications"'),
+             ('href="grants.html"', 'href="#grants"'), ('href="people.html"', 'href="#people"'), ('href="inside.html"', 'href="#inside-lab"'),
+             ('href="media.html"', 'href="#media"'), ('href="join.html"', 'href="#join"')):
+    _h = _h.replace(a, b)
+_h = _h.replace("<body>", '<body class="onepage">', 1)
+(ROOT / "onepage.html").write_text(_h)
 print("done")

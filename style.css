@@ -674,3 +674,11 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 .next-page+footer{margin-top:0}
 footer{margin-top:0}
 body>section:last-of-type{flex:1}
+
+/* one-page preview */
+.onepage .page-sec{scroll-margin-top:64px}
+.onepage #methods,.onepage #inside,.onepage #key-pubs{scroll-margin-top:84px}
+.page-hero .sec-title{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12;font-size:clamp(36px,5vw,54px);letter-spacing:-.025em;margin:10px 0 14px}
+.onepage .page-sec .page-hero{padding-top:56px}
+.onepage .page-sec>section{padding-bottom:48px}
+.onepage body>section:last-of-type,.onepage section{flex:none}
