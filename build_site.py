@@ -65,7 +65,7 @@ def pub(venue, title, url, authors):
 SOCIAL = "".join([
  pub("Nature · RR", "Testing the causal impact of social media reduction around the globe",
      "https://osf.io/preprints/psyarxiv/ujtxa_v1",
-     "Rathje*, Asimovic*, Ventura*, Mughal, Karsting, Robertson, Barrie, The Global Social Media Experiment Team, Tucker &amp; Van Bavel — Registered Report, In-Principle Acceptance at Nature"),
+     "Rathje*, Asimovic*, Ventura*, Karsting, Mughal, Robertson, Barrie, The Global Social Media Experiment Team, Tucker &amp; Van Bavel — Registered Report, In-Principle Acceptance at Nature"),
  pub("TiCS · 2025", "The psychology of virality", "https://doi.org/10.1016/j.tics.2025.06.014",
      "Rathje &amp; Van Bavel — Trends in Cognitive Sciences"),
  pub("Preprint", "Unfollowing partisan accounts reduces out-party animosity and increases social media satisfaction",

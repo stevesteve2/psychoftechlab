@@ -36,7 +36,7 @@ KP_GRID = '\n'.join([
       'Rathje, Ye, Globig, Pillai, Oldemburgo de Mello, Chen &amp; Van Bavel'),
  card('global', 'pub-global.jpg', 'Registered Report · In Principle Acceptance at Nature',
       'https://osf.io/preprints/psyarxiv/ujtxa_v1', 'Testing the causal impact of social media reduction around the globe',
-      'Rathje*, Asimovic*, Ventura*, Mughal, Karsting, Robertson, Barrie, The Global Social Media Experiment Team, Tucker &amp; Van Bavel'),
+      'Rathje*, Asimovic*, Ventura*, Karsting, Mughal, Robertson, Barrie, The Global Social Media Experiment Team, Tucker &amp; Van Bavel'),
  card('animosity', 'pub-animosity.jpg', 'PNAS · 2021',
       'https://doi.org/10.1073/pnas.2024292118', 'Out-group animosity drives engagement on social media',
       'Rathje, Van Bavel &amp; van der Linden'),
