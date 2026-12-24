@@ -739,3 +739,16 @@ h2.sub{margin-bottom:18px}
 .social-row a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
 .social-row svg{width:18px;height:18px;fill:currentColor}
 
+.social-row{gap:6px;margin-top:6px}
+.bio .social-row a,.social-row a{width:33px;height:33px}
+.social-row svg{width:14px;height:14px}
+.bio .bio-links{display:flex;flex-wrap:wrap;align-items:center}
+.bio .bio-links a.ico{display:inline-flex;align-items:center;justify-content:center;width:33px;height:33px;padding:0;color:var(--accent)}
+.bio .bio-links a.ico svg{width:14px;height:14px;fill:currentColor}
+
+/* network-brain logo in the nav */
+.logo .brand-brain{width:32px;height:30px;flex:none}
+@media(max-width:560px){.logo .brand-brain{width:26px;height:24px}}
+.email-note{margin-top:12px;font-size:14px;color:var(--muted)}
+.foot-note{margin-top:28px;padding-top:18px;border-top:1px solid var(--hairline);font-size:13px;color:var(--muted)}
+.email-note{font-size:16px;margin-top:16px}
