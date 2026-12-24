@@ -85,6 +85,9 @@ AI = "".join([
  pub("Preprint", "What counts as AI sycophancy? A taxonomy and expert survey of a fragmented construct",
      "https://arxiv.org/abs/2605.21778",
      "Ye, Ibrahim, Bo, Cheng, Mattsson, Vennemeyer, Kraut &amp; Rathje — under revision at FAccT"),
+ pub("Preprint", "AI writing on social media is associated with greater engagement and productivity",
+     "https://arxiv.org/abs/2611.35492",
+     "Wu, Ng, Ye, Zhang, He, Wallis &amp; Rathje — preprint"),
  pub("Nature · 2026", "Artificial intelligence and the future of public opinion research", "",
      "Hillygus, Rothschild, Clinton, Barari, Buskirk, Kreuter, Marlar, Rathje &amp; Shaw — Nature"),
  pub("CHB · 2026", "Perceived (mis)alignment in generative artificial intelligence varies across cultures", "",
@@ -354,9 +357,10 @@ JOIN_BODY = """
         <h3>Postdocs</h3>
         <p>If you are interested in doing a postdoc in the lab, I encourage you to consider applying
            for external sources of funding (like
-           <a href="https://carnegiebosch.cmu.edu/fellowships/index.html" target="_blank" rel="noopener">this one</a>),
-           since it is unlikely we will have funded postdoc positions available (unless we are
-           advertising them).</p>
+           <a href="https://carnegiebosch.cmu.edu/fellowships/index.html" target="_blank" rel="noopener">this one</a>).
+           I am also currently looking for a postdoc to help work on longitudinal field experiments
+           to test the causal impact of specific chatbot behaviors on mental health and social
+           behavior, funded by a recent grant from the Huo Family Foundation.</p>
       </div>
       <div class="card">
         <h3>Undergrad &amp; masters students</h3>
