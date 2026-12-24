@@ -503,14 +503,19 @@ page("grants.html", "Current Grants and Projects — Psychology of Technology La
      "Current grants and projects at the Psychology of Technology Lab at Carnegie Mellon University.",
      GRANTS_BODY)
 
-# ---------------------------------------------------------------- one-page preview
-# Everything on a single scrolling page (onepage.html). The separate pages above are untouched,
-# so going back is just not using this file.
+# ---------------------------------------------------------------- one-page site
+# ONE_PAGE = True : the whole site is a single scrolling page (index.html); the old page addresses
+#                   (publications.html, people.html, ...) redirect to their section.
+# ONE_PAGE = False: back to the separate pages built above. Change the flag and run this script again.
+ONE_PAGE = True
+
 import re as _re
 def _sec(anchor, body):
     body = _re.sub(r"<h1>(.*?)</h1>", r'<h2 class="sec-title">\1</h2>', body, flags=_re.S)
     return f'<div class="page-sec" id="{anchor}">\n{body}\n</div>\n'
-ONE_BODY = (INDEX_BODY.replace("__KP_GRID__", KP_GRID) + _sec("publications", PUBS_BODY) + _sec("grants", GRANTS_BODY)
+_home = INDEX_BODY.replace("__KP_GRID__", KP_GRID)
+_home = _re.sub(r'\s*<p class="more-btn">.*?</p>', "", _home, flags=_re.S)      # the publications list is just below now
+ONE_BODY = (_home + _sec("publications", PUBS_BODY) + _sec("grants", GRANTS_BODY)
             + _sec("people", PEOPLE_BODY) + _sec("inside-lab", INSIDE_BODY) + _sec("media", MEDIA_BODY) + _sec("join", JOIN_BODY))
 SPY = """
 <script>
@@ -525,14 +530,26 @@ SPY = """
   addEventListener('scroll',set,{passive:true}); set();
 })();
 </script>"""
-page("onepage.html", "Psychology of Technology Lab — Carnegie Mellon University",
-     "The Psychology of Technology Lab at Carnegie Mellon University, led by Steve Rathje, studies how social media and AI shape belief, emotion, and division.",
-     ONE_BODY, INDEX_SCRIPT + KP_TAP_JS + PUBS_SCRIPT + SPY)
-_h = (ROOT / "onepage.html").read_text()
-for a, b in (('href="index.html#methods"', 'href="#methods"'), ('href="index.html"', 'href="#top"'), ('href="publications.html"', 'href="#publications"'),
-             ('href="grants.html"', 'href="#grants"'), ('href="people.html"', 'href="#people"'), ('href="inside.html"', 'href="#inside-lab"'),
-             ('href="media.html"', 'href="#media"'), ('href="join.html"', 'href="#join"')):
-    _h = _h.replace(a, b)
-_h = _h.replace("<body>", '<body class="onepage">', 1)
-(ROOT / "onepage.html").write_text(_h)
+ANCHORS = {"publications.html": "publications", "grants.html": "grants", "people.html": "people", "inside.html": "inside-lab",
+           "media.html": "media", "join.html": "join"}
+if ONE_PAGE:
+    page("index.html", "Psychology of Technology Lab — Carnegie Mellon University",
+         "The Psychology of Technology Lab at Carnegie Mellon University, led by Steve Rathje, studies how social media and AI shape belief, emotion, and division.",
+         ONE_BODY, INDEX_SCRIPT + KP_TAP_JS + PUBS_SCRIPT + SPY)
+    _h = (ROOT / "index.html").read_text()
+    _h = _h.replace('href="index.html#methods"', 'href="#methods"').replace('href="index.html"', 'href="#top"')
+    for f, anc in ANCHORS.items(): _h = _h.replace(f'href="{f}"', f'href="#{anc}"')
+    _h = _h.replace("<body>", '<body class="onepage">', 1)
+    (ROOT / "index.html").write_text(_h)
+    for f, anc in ANCHORS.items():
+        (ROOT / f).write_text(f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>Psychology of Technology Lab</title>
+<link rel="canonical" href="{SITE}#{anc}">
+<meta http-equiv="refresh" content="0; url=index.html#{anc}">
+<script>location.replace("index.html#{anc}")</script>
+</head><body><p><a href="index.html#{anc}">Continue to the Psychology of Technology Lab</a></p></body></html>
+""")
+        print("redirect", f)
+if (ROOT / "onepage.html").exists(): (ROOT / "onepage.html").unlink()
 print("done")

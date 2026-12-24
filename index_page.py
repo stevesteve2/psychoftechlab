@@ -102,7 +102,7 @@ INDEX_BODY = """
 <section id="key-pubs">
   <div class="wrap">
     <div class="section-head">
-      <h2>Read some of our work:</h2>
+      <h2>Read some of our key publications:</h2>
     </div>
     <div class="kp-grid">
 __KP_GRID__
