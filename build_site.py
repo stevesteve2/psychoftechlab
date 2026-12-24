@@ -153,8 +153,6 @@ OTHER = "".join([
 PUBS_BODY = f"""
 <div class="wrap page-hero">
   <h1>Publications</h1>
-  <p>All publications and preprints on
-     <a href="https://scholar.google.com/citations?user=tw5jvawAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
 </div>
 <section style="padding-top:36px">
   <div class="wrap">
