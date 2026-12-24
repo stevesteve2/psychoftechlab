@@ -107,7 +107,7 @@ INDEX_BODY = """
     <div class="kp-grid">
 __KP_GRID__
     </div>
-    <p class="see-all"><a href="publications.html">Check out more of our publications →</a></p>
+    <p class="more-btn"><a class="btn ghost" href="publications.html">Check out more of our publications</a></p>
   </div>
 </section>
 """

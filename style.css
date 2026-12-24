@@ -653,3 +653,4 @@ nav.open #menuToggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)
 .kp-abs-panel p{font-size:12.5px;line-height:1.55}
 .page-hero p{max-width:720px;font-size:17.5px;line-height:1.65}
 .page-hero p{font-size:15.5px;line-height:1.65;max-width:680px}
+.more-btn{margin-top:28px;text-align:center}
