@@ -231,20 +231,6 @@ PEOPLE_BODY = """
         <div class="role">PhD Student (2026–)</div>
       </div>
     </div>
-    <div class="bio">
-      <div class="avatar">YZ</div>
-      <div>
-        <h3>Yutong Zhang</h3>
-        <div class="role">Affiliated Graduate Student</div>
-      </div>
-    </div>
-    <div class="bio">
-      <div class="avatar">VO</div>
-      <div>
-        <h3>Victoria Oldemburgo de Mello</h3>
-        <div class="role">Affiliated Postdoc</div>
-      </div>
-    </div>
   </div>
 </section>
 """
