@@ -11,7 +11,7 @@ HEAD = HEAD.replace('href="style.css"', 'href="style.css?v=' + hashlib.md5((ROOT
 NAV = (ROOT / "_nav.tmpl").read_text()
 FOOT = (ROOT / "_foot.tmpl").read_text()
 
-SITE = "https://stevesteve2.github.io/psychoftechlab/"   # change this when the custom domain is connected
+SITE = "https://psychoftechlab.com/"
 
 # reading order: each page ends with a band leading to the next one
 ORDER = [("index.html", "Home"), ("publications.html", "Publications"), ("grants.html", "Grants & Projects"), ("people.html", "People"),
