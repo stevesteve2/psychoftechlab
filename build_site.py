@@ -402,7 +402,6 @@ JOIN_BODY = """
     </div>
     <div class="cta-row" style="margin-top:36px">
       <a class="btn primary" href="mailto:srathje@andrew.cmu.edu">Email the lab</a>
-      <a class="btn ghost" href="people.html">Meet the team</a>
     </div>
   </div>
 </section>
