@@ -11,6 +11,8 @@ HEAD = HEAD.replace('href="style.css"', 'href="style.css?v=' + hashlib.md5((ROOT
 NAV = (ROOT / "_nav.tmpl").read_text()
 FOOT = (ROOT / "_foot.tmpl").read_text()
 
+SITE = "https://stevesteve2.github.io/psychoftechlab/"   # change this when the custom domain is connected
+
 def page(fname, title, desc, body, extra_script=""):
     nav = NAV if fname == "index.html" else NAV.replace(f'href="{fname}"', f'href="{fname}" class="active keep"')
     html = f"""<!DOCTYPE html>
@@ -20,6 +22,16 @@ def page(fname, title, desc, body, extra_script=""):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{title}</title>
 <meta name="description" content="{desc}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Psychology of Technology Lab">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{SITE}{'' if fname == 'index.html' else fname}">
+<meta property="og:image" content="{SITE}images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 {HEAD}</head>
 <body>
 {nav}

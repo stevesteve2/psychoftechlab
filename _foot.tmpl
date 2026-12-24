@@ -30,4 +30,9 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObser
   const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}}),{rootMargin:'0px 0px -6% 0px'});
   els.forEach(el=>{const sibs=[...el.parentNode.children];el.style.setProperty('--d',Math.min(sibs.indexOf(el),5)*60+'ms');el.classList.add('rv');ro.observe(el);});
 }
+// phone menu
+const mt=document.getElementById('menuToggle'), navEl=document.querySelector('nav');
+if(mt){mt.addEventListener('click',()=>{const o=navEl.classList.toggle('open');mt.setAttribute('aria-expanded',o);});
+  document.getElementById('navMenu').addEventListener('click',e=>{if(e.target.tagName==='A'){navEl.classList.remove('open');mt.setAttribute('aria-expanded','false');}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){navEl.classList.remove('open');mt.setAttribute('aria-expanded','false');}});}
 </script>

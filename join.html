@@ -5,23 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Work With Us — Psychology of Technology Lab</title>
 <meta name="description" content="Join the Psychology of Technology Lab: PhD, research assistant, and collaboration opportunities.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Psychology of Technology Lab">
+<meta property="og:title" content="Work With Us — Psychology of Technology Lab">
+<meta property="og:description" content="Join the Psychology of Technology Lab: PhD, research assistant, and collaboration opportunities.">
+<meta property="og:url" content="https://stevesteve2.github.io/psychoftechlab/join.html">
+<meta property="og:image" content="https://stevesteve2.github.io/psychoftechlab/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=abc1dd30">
+<link rel="stylesheet" href="style.css?v=a4eceed4">
 </head>
 <body>
 <nav>
   <div class="wrap nav-inner">
     <a class="logo" href="index.html"><span class="badge" aria-hidden="true"></span>Psychology of Technology Lab</a>
     <div class="nav-links">
-      <a href="index.html#methods">Research</a>
-      <a href="publications.html">Publications</a>
-      <a href="grants.html">Grants &amp; Projects</a>
-      <a href="people.html">People</a>
-      <a href="inside.html">Inside the Lab</a>
-      <a href="media.html">Media</a>
-      <a href="join.html" class="active keep" class="keep">Work With Us</a>
+      <div class="nav-menu" id="navMenu">
+        <a href="index.html#methods">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="grants.html">Grants &amp; Projects</a>
+        <a href="people.html">People</a>
+        <a href="inside.html">Inside the Lab</a>
+        <a href="media.html">Media</a>
+        <a href="join.html" class="active keep" class="keep">Work With Us</a>
+      </div>
+      <button id="menuToggle" class="keep" aria-label="Menu" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span></button>
       <button id="themeToggle" class="keep" aria-label="Toggle color theme" title="Switch light / dark">◐</button>
     </div>
   </div>
@@ -99,6 +112,11 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObser
   const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}}),{rootMargin:'0px 0px -6% 0px'});
   els.forEach(el=>{const sibs=[...el.parentNode.children];el.style.setProperty('--d',Math.min(sibs.indexOf(el),5)*60+'ms');el.classList.add('rv');ro.observe(el);});
 }
+// phone menu
+const mt=document.getElementById('menuToggle'), navEl=document.querySelector('nav');
+if(mt){mt.addEventListener('click',()=>{const o=navEl.classList.toggle('open');mt.setAttribute('aria-expanded',o);});
+  document.getElementById('navMenu').addEventListener('click',e=>{if(e.target.tagName==='A'){navEl.classList.remove('open');mt.setAttribute('aria-expanded','false');}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){navEl.classList.remove('open');mt.setAttribute('aria-expanded','false');}});}
 </script>
 
 </body>
