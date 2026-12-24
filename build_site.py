@@ -213,7 +213,7 @@ PEOPLE_BODY = """
            New York Times, the Los Angeles Times, the Boston Globe, and Psychology Today. He also
            makes science communication videos on TikTok under the name
            <a href="https://www.tiktok.com/@stevepsychology" target="_blank" rel="noopener">@stevepsychology</a>.</p>
-        <p style="margin-top:12px"><a href="https://stevenrathje.com/media/Steve%20Rathje%20CV%202026.pdf" target="_blank" rel="noopener">Curriculum Vitae →</a></p>
+        <p style="margin-top:12px"><a href="Steve-Rathje-CV.pdf" target="_blank" rel="noopener">Curriculum Vitae →</a></p>
         <div class="bio-links">
           <a href="https://stevenrathje.com" target="_blank" rel="noopener">Website</a>
           <a href="https://www.hcii.cmu.edu/people/steve-rathje" target="_blank" rel="noopener">CMU page</a>
