@@ -236,6 +236,7 @@ PEOPLE_BODY = """
         <h3>Meryl Ye</h3>
         <div class="role">PhD Student (2024–)</div>
         <p>Meryl studies the socioemotional effects of AI and designs longitudinal field experiments to test the impact of certain chatbot behaviors, such as sycophancy or expressed certainty.</p>
+        <p class="key-papers"><span>Key papers:</span></p><ul class="key-papers-list"><li><a href="https://arxiv.org/abs/2605.21778" target="_blank" rel="noopener">What counts as AI sycophancy? A taxonomy and expert survey of a fragmented construct</a></li><li><a href="https://arxiv.org/abs/2607.25166" target="_blank" rel="noopener">Individual-level interventions against sycophantic AI reduce its appeal but not its persuasiveness</a></li></ul>
         <div class="bio-links"><a href="https://merylye.github.io/" target="_blank" rel="noopener">Website</a><a href="mailto:merylye@cmu.edu">Email</a></div>
       </div>
     </div>
@@ -245,6 +246,7 @@ PEOPLE_BODY = """
         <h3>Kevin Hernandez</h3>
         <div class="role">PhD Student (2026–)</div>
         <p>Kevin studies the impact of AI “dark patterns” using experimental methods, and studies how AI behavior can lead us to drift from our goals using field studies.</p>
+        <p class="key-papers"><span>Key paper:</span></p><ul class="key-papers-list"><li>Praise is more obvious, agreement is more harmful: Two forms of AI sycophancy have different consequences (preprint available soon)</li></ul>
         <div class="bio-links"><a href="https://kevvinnnh.github.io/" target="_blank" rel="noopener">Website</a><a href="mailto:kevinher@andrew.cmu.edu">Email</a></div>
       </div>
     </div>
@@ -254,6 +256,7 @@ PEOPLE_BODY = """
         <h3>Changyang Wu</h3>
         <div class="role">PhD Student (2026–)</div>
         <p>Changyang studies the impact of AI personalization using longitudinal field experiments. He also has conducted work on how biased prompting impacts AI output and attitudes, and the impact of AI-generated content on social media.</p>
+        <p class="key-papers"><span>Key paper:</span></p><ul class="key-papers-list"><li><a href="https://arxiv.org/abs/2611.35492" target="_blank" rel="noopener">AI writing on social media is associated with greater engagement and productivity</a></li></ul>
         <div class="bio-links"><a href="https://sc.cs.cmu.edu/people/students/changyang-wu.html" target="_blank" rel="noopener">CMU page</a><a href="mailto:changyaw@andrew.cmu.edu">Email</a></div>
       </div>
     </div>
